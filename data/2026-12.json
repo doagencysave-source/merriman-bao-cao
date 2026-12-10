@@ -1,34 +1,37 @@
 {
-  "thang": "2026-12",
-  "cap_nhat": "2026-12-07T09:30:00+07:00",
-  "google": {
-    "chien_dich": [
-      {"ten": "Google Mua sắm (Shopping) Merriman T11", "trang_thai": "Đang chạy", "hien_thi": 30959, "nhap": 299, "ctr": 0.97, "ty_le_hien_thi": null, "chuyen_doi": 0, "cuoc_goi": 0},
-      {"ten": "Google Tìm kiếm Đồng phục Merriman T11", "trang_thai": "Tạm dừng", "hien_thi": 0, "nhap": 0, "ctr": 0, "ty_le_hien_thi": null, "chuyen_doi": 0, "cuoc_goi": 0}
-    ],
-    "theo_ngay": [
-      {"ngay": "2026-12-01", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-      {"ngay": "2026-12-02", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-      {"ngay": "2026-12-03", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-      {"ngay": "2026-12-04", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-      {"ngay": "2026-12-05", "hien_thi": 13031, "nhap": 127, "chuyen_doi": 0},
-      {"ngay": "2026-12-06", "hien_thi": 16969, "nhap": 162, "chuyen_doi": 0},
-      {"ngay": "2026-12-07", "hien_thi": 959, "nhap": 10, "chuyen_doi": 0}
-    ],
-    "cum_tu": [
-      {"cum_tu": "merriman", "hien_thi": 934, "nhap": 5, "chuyen_doi": 0},
-      {"cum_tu": "áo khoác nam", "hien_thi": 171, "nhap": 3, "chuyen_doi": 0},
-      {"cum_tu": "áo vest nam cao cấp", "hien_thi": 85, "nhap": 3, "chuyen_doi": 0},
-      {"cum_tu": "vest nam", "hien_thi": 84, "nhap": 3, "chuyen_doi": 0},
-      {"cum_tu": "blazer", "hien_thi": 41, "nhap": 3, "chuyen_doi": 0},
-      {"cum_tu": "merriman đà nẵng", "hien_thi": 297, "nhap": 1, "chuyen_doi": 0},
-      {"cum_tu": "vest nam hà nội", "hien_thi": 114, "nhap": 1, "chuyen_doi": 0},
-      {"cum_tu": "thời trang merriman", "hien_thi": 105, "nhap": 1, "chuyen_doi": 0},
-      {"cum_tu": "áo vest nam", "hien_thi": 103, "nhap": 1, "chuyen_doi": 0},
-      {"cum_tu": "áo sơ mi nam cao cấp", "hien_thi": 72, "nhap": 1, "chuyen_doi": 0},
-      {"cum_tu": "quần tây nam", "hien_thi": 44, "nhap": 2, "chuyen_doi": 0},
-      {"cum_tu": "áo khoác nam cao cấp", "hien_thi": 44, "nhap": 2, "chuyen_doi": 0}
-    ]
-  },
-  "facebook": {"chien_dich": [], "theo_ngay": []}
+"thang": "2026-12",
+"cap_nhat": "2026-12-10T10:20:00+07:00",
+"google": {
+"chien_dich": [
+{"ten": "Google Mua sắm (Shopping) Merriman T11", "trang_thai": "Đang chạy", "hien_thi": 47784, "nhap": 459, "ctr": 0.96, "ty_le_hien_thi": null, "chuyen_doi": 0, "cuoc_goi": 0},
+{"ten": "Google Tìm kiếm Đồng phục Merriman T11", "trang_thai": "Tạm dừng", "hien_thi": 0, "nhap": 0, "ctr": 0, "ty_le_hien_thi": null, "chuyen_doi": 0, "cuoc_goi": 0}
+],
+"theo_ngay": [
+{"ngay": "2026-12-01", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
+{"ngay": "2026-12-02", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
+{"ngay": "2026-12-03", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
+{"ngay": "2026-12-04", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
+{"ngay": "2026-12-05", "hien_thi": 13031, "nhap": 127, "chuyen_doi": 0},
+{"ngay": "2026-12-06", "hien_thi": 16969, "nhap": 162, "chuyen_doi": 0},
+{"ngay": "2026-12-07", "hien_thi": 10692, "nhap": 90, "chuyen_doi": 0},
+{"ngay": "2026-12-08", "hien_thi": 5333, "nhap": 54, "chuyen_doi": 0},
+{"ngay": "2026-12-09", "hien_thi": 707, "nhap": 26, "chuyen_doi": 0},
+{"ngay": "2026-12-10", "hien_thi": 1052, "nhap": 0, "chuyen_doi": 0}
+],
+"cum_tu": [
+{"cum_tu": "merriman", "hien_thi": 1486, "nhap": 7, "chuyen_doi": 0},
+{"cum_tu": "áo khoác nam", "hien_thi": 211, "nhap": 4, "chuyen_doi": 0},
+{"cum_tu": "áo vest nam", "hien_thi": 151, "nhap": 4, "chuyen_doi": 0},
+{"cum_tu": "vest nam", "hien_thi": 115, "nhap": 4, "chuyen_doi": 0},
+{"cum_tu": "quần tây nam", "hien_thi": 103, "nhap": 4, "chuyen_doi": 0},
+{"cum_tu": "áo khoác nam cao cấp", "hien_thi": 73, "nhap": 4, "chuyen_doi": 0},
+{"cum_tu": "blazer", "hien_thi": 55, "nhap": 3, "chuyen_doi": 0},
+{"cum_tu": "mẫu vest nam", "hien_thi": 6, "nhap": 3, "chuyen_doi": 0},
+{"cum_tu": "áo sơ mi nữ", "hien_thi": 225, "nhap": 2, "chuyen_doi": 0},
+{"cum_tu": "merriman đà nẵng", "hien_thi": 356, "nhap": 1, "chuyen_doi": 0},
+{"cum_tu": "áo sơ mi nam", "hien_thi": 288, "nhap": 1, "chuyen_doi": 0},
+{"cum_tu": "áo merriman", "hien_thi": 162, "nhap": 0, "chuyen_doi": 0}
+]
+},
+"facebook": {"chien_dich": [], "theo_ngay": []}
 }
