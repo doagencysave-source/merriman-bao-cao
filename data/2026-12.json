@@ -1,37 +1,214 @@
 {
-"thang": "2026-12",
-"cap_nhat": "2026-12-10T10:20:00+07:00",
-"google": {
-"chien_dich": [
-{"ten": "Google Mua sắm (Shopping) Merriman T11", "trang_thai": "Đang chạy", "hien_thi": 47784, "nhap": 459, "ctr": 0.96, "ty_le_hien_thi": null, "chuyen_doi": 0, "cuoc_goi": 0},
-{"ten": "Google Tìm kiếm Đồng phục Merriman T11", "trang_thai": "Tạm dừng", "hien_thi": 0, "nhap": 0, "ctr": 0, "ty_le_hien_thi": null, "chuyen_doi": 0, "cuoc_goi": 0}
-],
-"theo_ngay": [
-{"ngay": "2026-12-01", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-{"ngay": "2026-12-02", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-{"ngay": "2026-12-03", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-{"ngay": "2026-12-04", "hien_thi": 0, "nhap": 0, "chuyen_doi": 0},
-{"ngay": "2026-12-05", "hien_thi": 13031, "nhap": 127, "chuyen_doi": 0},
-{"ngay": "2026-12-06", "hien_thi": 16969, "nhap": 162, "chuyen_doi": 0},
-{"ngay": "2026-12-07", "hien_thi": 10692, "nhap": 90, "chuyen_doi": 0},
-{"ngay": "2026-12-08", "hien_thi": 5333, "nhap": 54, "chuyen_doi": 0},
-{"ngay": "2026-12-09", "hien_thi": 707, "nhap": 26, "chuyen_doi": 0},
-{"ngay": "2026-12-10", "hien_thi": 1052, "nhap": 0, "chuyen_doi": 0}
-],
-"cum_tu": [
-{"cum_tu": "merriman", "hien_thi": 1486, "nhap": 7, "chuyen_doi": 0},
-{"cum_tu": "áo khoác nam", "hien_thi": 211, "nhap": 4, "chuyen_doi": 0},
-{"cum_tu": "áo vest nam", "hien_thi": 151, "nhap": 4, "chuyen_doi": 0},
-{"cum_tu": "vest nam", "hien_thi": 115, "nhap": 4, "chuyen_doi": 0},
-{"cum_tu": "quần tây nam", "hien_thi": 103, "nhap": 4, "chuyen_doi": 0},
-{"cum_tu": "áo khoác nam cao cấp", "hien_thi": 73, "nhap": 4, "chuyen_doi": 0},
-{"cum_tu": "blazer", "hien_thi": 55, "nhap": 3, "chuyen_doi": 0},
-{"cum_tu": "mẫu vest nam", "hien_thi": 6, "nhap": 3, "chuyen_doi": 0},
-{"cum_tu": "áo sơ mi nữ", "hien_thi": 225, "nhap": 2, "chuyen_doi": 0},
-{"cum_tu": "merriman đà nẵng", "hien_thi": 356, "nhap": 1, "chuyen_doi": 0},
-{"cum_tu": "áo sơ mi nam", "hien_thi": 288, "nhap": 1, "chuyen_doi": 0},
-{"cum_tu": "áo merriman", "hien_thi": 162, "nhap": 0, "chuyen_doi": 0}
-]
-},
-"facebook": {"chien_dich": [], "theo_ngay": []}
+ "thang": "2026-12",
+ "cap_nhat": "2026-12-13T11:40:00+07:00",
+ "google": {
+  "chien_dich": [
+   {
+    "ten": "Google Mua sắm (Shopping) Merriman T11",
+    "trang_thai": "Đang chạy",
+    "hien_thi": 50802,
+    "nhap": 506,
+    "ctr": 1.0,
+    "ty_le_hien_thi": null,
+    "chuyen_doi": 3,
+    "cuoc_goi": null
+   },
+   {
+    "ten": "Google Tìm kiếm Đồng phục Merriman (bản mới từ 10/12)",
+    "trang_thai": "Đang chạy",
+    "hien_thi": 559,
+    "nhap": 36,
+    "ctr": 6.44,
+    "ty_le_hien_thi": null,
+    "chuyen_doi": 4,
+    "cuoc_goi": null
+   },
+   {
+    "ten": "Google Tìm kiếm Đồng phục Merriman T11",
+    "trang_thai": "Tạm dừng",
+    "hien_thi": 0,
+    "nhap": 0,
+    "ctr": 0,
+    "ty_le_hien_thi": null,
+    "chuyen_doi": 0,
+    "cuoc_goi": 0
+   }
+  ],
+  "theo_ngay": [
+   {
+    "ngay": "2026-12-01",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-02",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-03",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-04",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-05",
+    "hien_thi": 13031,
+    "nhap": 127,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-06",
+    "hien_thi": 16969,
+    "nhap": 162,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-07",
+    "hien_thi": 10692,
+    "nhap": 90,
+    "chuyen_doi": 2
+   },
+   {
+    "ngay": "2026-12-08",
+    "hien_thi": 5333,
+    "nhap": 54,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-09",
+    "hien_thi": 707,
+    "nhap": 26,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-10",
+    "hien_thi": 3180,
+    "nhap": 30,
+    "chuyen_doi": 1
+   },
+   {
+    "ngay": "2026-12-11",
+    "hien_thi": 584,
+    "nhap": 20,
+    "chuyen_doi": 1
+   },
+   {
+    "ngay": "2026-12-12",
+    "hien_thi": 675,
+    "nhap": 22,
+    "chuyen_doi": 2
+   },
+   {
+    "ngay": "2026-12-13",
+    "hien_thi": 190,
+    "nhap": 11,
+    "chuyen_doi": 1
+   }
+  ],
+  "cum_tu": [
+   {
+    "cum_tu": "merriman",
+    "hien_thi": 1486,
+    "nhap": 7,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo khoác nam",
+    "hien_thi": 211,
+    "nhap": 4,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo vest nam",
+    "hien_thi": 151,
+    "nhap": 4,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "vest nam",
+    "hien_thi": 115,
+    "nhap": 4,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "quần tây nam",
+    "hien_thi": 103,
+    "nhap": 4,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo khoác nam cao cấp",
+    "hien_thi": 73,
+    "nhap": 4,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "blazer",
+    "hien_thi": 55,
+    "nhap": 3,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "mẫu vest nam",
+    "hien_thi": 6,
+    "nhap": 3,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "may đồng phục đà nẵng",
+    "hien_thi": 9,
+    "nhap": 2,
+    "chuyen_doi": 1
+   },
+   {
+    "cum_tu": "đồng phục",
+    "hien_thi": 16,
+    "nhap": 2,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo sơ mi nữ",
+    "hien_thi": 225,
+    "nhap": 2,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "merriman đà nẵng",
+    "hien_thi": 356,
+    "nhap": 1,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo sơ mi nam",
+    "hien_thi": 288,
+    "nhap": 1,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "xưởng may đồng phục hcm",
+    "hien_thi": 1,
+    "nhap": 1,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "đồng phục hạ long",
+    "hien_thi": 1,
+    "nhap": 1,
+    "chuyen_doi": 0
+   }
+  ]
+ },
+ "facebook": {
+  "chien_dich": [],
+  "theo_ngay": []
+ }
 }
