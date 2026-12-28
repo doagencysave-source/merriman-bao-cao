@@ -1,16 +1,16 @@
 {
  "thang": "2026-12",
- "cap_nhat": "2026-12-25T13:45:00+07:00",
+ "cap_nhat": "2026-12-28T08:30:00+07:00",
  "google": {
   "chien_dich": [
    {
     "ten": "Google Mua sắm (Shopping) Merriman",
-    "trang_thai": "Đang chạy",
-    "hien_thi": 233889,
-    "nhap": 2117,
-    "ctr": 0.91,
+    "trang_thai": "Tạm dừng",
+    "hien_thi": 398146,
+    "nhap": 4034,
+    "ctr": 1.01,
     "ty_le_hien_thi": null,
-    "chuyen_doi": 11,
+    "chuyen_doi": 14,
     "cuoc_goi": null
    },
    {
@@ -181,46 +181,70 @@
    },
    {
     "ngay": "2026-12-25",
-    "hien_thi": 24602,
-    "nhap": 240,
+    "hien_thi": 67583,
+    "nhap": 699,
+    "chuyen_doi": 1
+   },
+   {
+    "ngay": "2026-12-26",
+    "hien_thi": 79931,
+    "nhap": 937,
+    "chuyen_doi": 2
+   },
+   {
+    "ngay": "2026-12-27",
+    "hien_thi": 41346,
+    "nhap": 521,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-28",
+    "hien_thi": 0,
+    "nhap": 0,
     "chuyen_doi": 0
    }
   ],
   "cum_tu": [
    {
+    "cum_tu": "áo khoác nam",
+    "hien_thi": 2085,
+    "nhap": 32,
+    "chuyen_doi": 0
+   },
+   {
     "cum_tu": "merriman",
-    "hien_thi": 3467,
-    "nhap": 16,
+    "hien_thi": 3671,
+    "nhap": 17,
     "chuyen_doi": 2
    },
    {
-    "cum_tu": "áo khoác nam",
-    "hien_thi": 1163,
-    "nhap": 21,
-    "chuyen_doi": 0
-   },
-   {
-    "cum_tu": "áo vest nam",
-    "hien_thi": 794,
-    "nhap": 12,
-    "chuyen_doi": 0
-   },
-   {
     "cum_tu": "vest nam",
-    "hien_thi": 595,
-    "nhap": 10,
+    "hien_thi": 960,
+    "nhap": 17,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo sơ mi nữ",
+    "hien_thi": 1390,
+    "nhap": 17,
     "chuyen_doi": 0
    },
    {
     "cum_tu": "áo vest nam cao cấp",
-    "hien_thi": 408,
-    "nhap": 9,
+    "hien_thi": 572,
+    "nhap": 17,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo vest nam",
+    "hien_thi": 1422,
+    "nhap": 16,
     "chuyen_doi": 0
    },
    {
     "cum_tu": "áo khoác nam cao cấp",
-    "hien_thi": 304,
-    "nhap": 9,
+    "hien_thi": 478,
+    "nhap": 15,
     "chuyen_doi": 0
    },
    {
