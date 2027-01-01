@@ -1,12 +1,12 @@
 {
  "thang": "2026-12",
- "cap_nhat": "2026-12-28T08:30:00+07:00",
+ "cap_nhat": "2027-01-01T08:30:00+07:00",
  "google": {
   "chien_dich": [
    {
     "ten": "Google Mua sắm (Shopping) Merriman",
     "trang_thai": "Tạm dừng",
-    "hien_thi": 398146,
+    "hien_thi": 398144,
     "nhap": 4034,
     "ctr": 1.01,
     "ty_le_hien_thi": null,
@@ -202,6 +202,24 @@
     "hien_thi": 0,
     "nhap": 0,
     "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-29",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-30",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
+   },
+   {
+    "ngay": "2026-12-31",
+    "hien_thi": 0,
+    "nhap": 0,
+    "chuyen_doi": 0
    }
   ],
   "cum_tu": [
@@ -248,15 +266,39 @@
     "chuyen_doi": 0
    },
    {
-    "cum_tu": "thương hiệu áo sơ mi nam cao cấp",
-    "hien_thi": 97,
-    "nhap": 7,
+    "cum_tu": "áo len gile nam",
+    "hien_thi": 257,
+    "nhap": 13,
     "chuyen_doi": 0
    },
    {
     "cum_tu": "váy chữ a",
-    "hien_thi": 94,
-    "nhap": 7,
+    "hien_thi": 135,
+    "nhap": 12,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "chân váy chữ a",
+    "hien_thi": 292,
+    "nhap": 11,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo sơ mi nam",
+    "hien_thi": 1831,
+    "nhap": 11,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "quần tây nam",
+    "hien_thi": 1216,
+    "nhap": 8,
+    "chuyen_doi": 0
+   },
+   {
+    "cum_tu": "áo sơ mi trắng",
+    "hien_thi": 634,
+    "nhap": 8,
     "chuyen_doi": 0
    },
    {
@@ -264,18 +306,6 @@
     "hien_thi": 26,
     "nhap": 5,
     "chuyen_doi": 1
-   },
-   {
-    "cum_tu": "đồng phục",
-    "hien_thi": 18,
-    "nhap": 2,
-    "chuyen_doi": 0
-   },
-   {
-    "cum_tu": "đồng phục ngân hàng",
-    "hien_thi": 11,
-    "nhap": 0,
-    "chuyen_doi": 0
    }
   ]
  },
